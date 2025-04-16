@@ -2,10 +2,10 @@
 
 Следуйте этим шагам, чтобы запустить "Гном-пивовар":
 
-1. Перейдите в [Releases](https://github.com/[твой_аккаунт]/GnomPivovar/releases).
-2. Скачайте последний релиз (`GnomPivovar_vX.X.zip`).
+1. Перейдите в [Releases](https://github.com/KuraGa-Games/DwarvenBrewery/releases).
+2. Скачайте последний релиз (`DwarvenBrewery_vX.X.zip`).
 3. Распакуйте архив в любую папку.
-4. Запустите `GnomPivovar.exe`.
+4. Запустите `DwarvenBrewery.exe`.
 
 ## Системные требования
 - **ОС**: Windows 10/11.
